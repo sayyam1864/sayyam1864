@@ -4,6 +4,7 @@
 
 I'm in the final year of my degree and interested in software engineering jobs, internships and master's programmes.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sayyam%20Tahir-0A66C2)](https://www.linkedin.com/in/sayyam-tahir-729849290/)
 [![Email](https://img.shields.io/badge/Email-sayyamtahir1864%40gmail.com-1D6D5A?logo=gmail&logoColor=white)](mailto:sayyamtahir1864@gmail.com)
 
 ## Featured projects
