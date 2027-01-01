@@ -56,6 +56,7 @@ Note-taking app for students and teachers, designed around accessibility.<br><br
 
 ## Achievements
 
+- 🎓 **Campus Honor Roll**, two semesters in a row: Fall 2025 and Spring 2026
 - 🏆 **First position, Mobile Application Development**, Inter-Subject Project Competition, December 2025
 - 🏆 **First position, Game Development**, Inter-Subject Project Competition, December 2025
 
