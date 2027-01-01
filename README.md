@@ -44,6 +44,26 @@ Note-taking app for students and teachers, designed around accessibility.<br><br
 </tr>
 </table>
 
+## Earlier university work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sayyam1864/cinema-scope"><img src="https://raw.githubusercontent.com/sayyam1864/cinema-scope/main/docs/screenshots/home.jpg" alt="Cinema Scope home page with velvet curtains around a film picture"></a>
+<h3><a href="https://github.com/sayyam1864/cinema-scope">Cinema Scope</a></h3>
+Movie search, watchlist and film diary. Semester 4 group project where I worked on the API and part of the front end.<br><br>
+<b>React · Vite · OMDb API</b><br>
+<a href="https://cinema-scope-orpin.vercel.app">Live demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sayyam1864/book-shop-java"><img src="https://raw.githubusercontent.com/sayyam1864/book-shop-java/main/docs/shop.png" alt="Book Shop window with a pile of books, customers and sales"></a>
+<h3><a href="https://github.com/sayyam1864/book-shop-java">Book Shop</a></h3>
+Desktop app for a small book shop, built on my own stack and queue. Solo project from semesters 3 and 4.<br><br>
+<b>Java · Swing</b>
+</td>
+</tr>
+</table>
+
 ## Skills
 
 | Area | What I have used in projects |
